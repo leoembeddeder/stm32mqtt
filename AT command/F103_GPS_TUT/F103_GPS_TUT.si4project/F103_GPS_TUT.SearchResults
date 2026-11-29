@@ -1,0 +1,7 @@
+---- Wait_for Matches (6 in 3 files) ----
+main in main.c (Core\Src) : 	  if (Wait_for("GGA") == 1)
+main in main.c (Core\Src) : 	  if (Wait_for("RMC") == 1)
+uartRingBuffer.c (Core\Src) line 227 :  * Use it either after (IsDataAvailable) or after (Wait_for) functions
+uartRingBuffer.c (Core\Src) line 283 : int Wait_for (char *string)
+uartRingBuffer.h (Core\Inc) line 87 : * USAGE: while (!(Wait_for("some string")));
+uartRingBuffer.h (Core\Inc) line 89 : int Wait_for (char *string);

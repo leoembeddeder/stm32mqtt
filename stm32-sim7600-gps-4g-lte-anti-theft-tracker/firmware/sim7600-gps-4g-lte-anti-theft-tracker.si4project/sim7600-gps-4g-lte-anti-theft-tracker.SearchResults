@@ -1,0 +1,20 @@
+---- sim_buffer Matches (19 in 1 files) ----
+SIM7600E.c (Core\Src) line 35 : char sim_buffer[RX_BUFFER_SIZE];
+HAL_UART_RxCpltCallback in SIM7600E.c (Core\Src) :     	            sim_buffer[idx++] = rx_data;
+HAL_UART_RxCpltCallback in SIM7600E.c (Core\Src) :     	            sim_buffer[idx] = '\0';
+HAL_UART_RxCpltCallback in SIM7600E.c (Core\Src) :     	 //LOG_RX(sim_buffer);
+waitForResponse in SIM7600E.c (Core\Src) :     	if (bufferContains(sim_buffer,expected))
+SendAtCommand in SIM7600E.c (Core\Src) : 	memset(sim_buffer, 0, RX_BUFFER_SIZE); //reset the buffer
+SendAtCommand in SIM7600E.c (Core\Src) : 		LOG_RX(sim_buffer);
+SendRawText in SIM7600E.c (Core\Src) :     memset(sim_buffer, 0, RX_BUFFER_SIZE); // reset buffer
+WaitForGPSFix in SIM7600E.c (Core\Src) : 			if (!bufferContains(sim_buffer, "+CGPSINFO: ,")) {
+waitForPrompt in SIM7600E.c (Core\Src) :             if (sim_buffer[i] == prompt)
+sendGPS_over_SMS in SIM7600E.c (Core\Src) : 	GPSData gps = parseGPS(sim_buffer);
+sendGPS_over_SMS in SIM7600E.c (Core\Src) : 			LOG_RX(sim_buffer);
+checkRI in SIM7600E.c (Core\Src) : 			extractSMSMessage(sim_buffer, smsText, sizeof(smsText));
+publishGPS_over_MQTT in SIM7600E.c (Core\Src) : 	GPSData gps = parseGPS(sim_buffer);
+publishGPS_over_MQTT in SIM7600E.c (Core\Src) : 	LOG_RX(sim_buffer);
+publishGPS_over_MQTT in SIM7600E.c (Core\Src) : 	LOG_RX(sim_buffer);
+checkCommand in SIM7600E.c (Core\Src) : 	if (bufferContains(sim_buffer,"+CMQTTRX")) {
+checkCommand in SIM7600E.c (Core\Src) : 		if (bufferContains( sim_buffer, text)){
+checkCommand in SIM7600E.c (Core\Src) : 			 memset(sim_buffer, 0, RX_BUFFER_SIZE); //reset the buffer

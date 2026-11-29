@@ -1,0 +1,16 @@
+---- SIM_SendCommand Matches (15 in 2 files) ----
+ConnectNetwork in network_sim7670.c (Core\mqtt_lib) : 	if (SIM_SendCommand(&huart5, "AT+CMQTTSTART", "OK", TIMEOUT_MS) != 0) {
+ConnectNetwork in network_sim7670.c (Core\mqtt_lib) : 	if (SIM_SendCommand(&huart5, cmd, "OK", TIMEOUT_MS) != 0) {
+ConnectNetwork in network_sim7670.c (Core\mqtt_lib) : 	if (SIM_SendCommand(&huart5, cmd, "OK", TIMEOUT_MS) != 0) {
+ConnectNetwork in network_sim7670.c (Core\mqtt_lib) : 		SIM_SendCommand(&huart5, "AT+CMQTTSTOP", "OK", TIMEOUT_MS);
+network_sim7670.c (Core\mqtt_lib) line 157 : int SIM_SendCommand(UART_HandleTypeDef* uart, const char* command, const char* expected_response, uint32_t timeout) {
+Network_Init in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, "AT+CMEE=2", "OK", TIMEOUT_MS) != 0) {
+Network_Init in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, "AT+CGATT=1", "OK", TIMEOUT_MS) != 0) {
+Network_Init in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, "AT+CGDCONT=1,\"IP\",\"blweb\"", "OK", TIMEOUT_MS) != 0) {
+Network_Init in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, "AT+CGACT=1,1", "OK", TIMEOUT_MS) != 0) {
+MQTT_Connect in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, cmd, "OK", TIMEOUT_MS) != 0) {
+MQTT_Connect in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, cmd, "OK", TIMEOUT_MS) != 0) {
+MQTT_Connect in network_sim7670.c (Core\mqtt_lib) :         SIM_SendCommand(&huart5, "AT+CMQTTSTOP", "OK", TIMEOUT_MS);
+MQTT_Publish in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, cmd, ">", TIMEOUT_MS) != 0) {
+MQTT_Publish in network_sim7670.c (Core\mqtt_lib) :     if (SIM_SendCommand(&huart5, payload, "OK", TIMEOUT_MS) != 0) {
+network_sim7670.h (Core\mqtt_lib) line 54 : int SIM_SendCommand(UART_HandleTypeDef* uart, const char* command, const char* expected_response, uint32_t timeout);

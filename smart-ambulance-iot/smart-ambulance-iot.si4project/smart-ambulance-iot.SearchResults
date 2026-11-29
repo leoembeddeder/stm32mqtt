@@ -1,0 +1,7 @@
+---- rx_buf Matches (7 in 1 files) ----
+esp8266.c (firmware\Smart_ambulance\Core\Src) line 24 : static char rx_buf[512];
+ESP8266_SendAT in esp8266.c (firmware\Smart_ambulance\Core\Src) :     memset(rx_buf, 0, sizeof(rx_buf));
+ESP8266_SendAT in esp8266.c (firmware\Smart_ambulance\Core\Src) :             if (idx < sizeof(rx_buf) - 1) {
+ESP8266_SendAT in esp8266.c (firmware\Smart_ambulance\Core\Src) :                 rx_buf[idx++] = (char)byte;
+ESP8266_SendAT in esp8266.c (firmware\Smart_ambulance\Core\Src) :                 rx_buf[idx]   = '\0';
+ESP8266_SendAT in esp8266.c (firmware\Smart_ambulance\Core\Src) :             if (strstr(rx_buf, expected) != NULL) {

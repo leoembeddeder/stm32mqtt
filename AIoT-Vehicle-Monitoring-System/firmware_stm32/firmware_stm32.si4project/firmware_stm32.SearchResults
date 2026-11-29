@@ -1,0 +1,5 @@
+---- Modem_RX_Callback Matches (4 in 4 files) ----
+app_config.h (include) line 82 : void Modem_RX_Callback(void);
+main.c (src) line 96 : void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart) { if (huart->Instance == USART1) Modem_RX_Callback(); }
+simcom_a76xx.c (src) line 11 : void Modem_RX_Callback(void) {
+simcom_a76xx.h (include) line 15 : void Modem_RX_Callback(void);

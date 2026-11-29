@@ -1,0 +1,5 @@
+---- Get_after Matches (4 in 3 files) ----
+Server_Start in ESP_DATA_HANDLER.c (Core\Src) : 	while (!(Get_after("+IPD,", 1, &Link_ID)));
+UartRingbuffer.c (Core\Src) line 263 : int Get_after (char *string, uint8_t numberofchars, char *buffertosave)
+UartRingbuffer.h (Core\Inc) line 80 : * USAGE: while (!(Get_after ("some string", 6, buffer)));
+UartRingbuffer.h (Core\Inc) line 82 : int Get_after (char *string, uint8_t numberofchars, char *buffertosave);

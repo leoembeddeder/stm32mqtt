@@ -1,0 +1,5 @@
+---- Get_after Matches (4 in 3 files) ----
+main in main.c (Core\Src) : 		  if (Get_after("AT version:", 8, buffer, wifi_uart))
+UartRingbuffer_multi.c (Core\Src) line 280 : int Get_after (char *string, uint8_t numberofchars, char *buffertosave, UART_HandleTypeDef *uart)
+UartRingbuffer_multi.h (Core\Inc) line 71 : * USAGE: while (!(Get_after ("some string", 6, buffer, uart)));
+UartRingbuffer_multi.h (Core\Inc) line 73 : int Get_after (char *string, uint8_t numberofchars, char *buffertosave, UART_HandleTypeDef *uart);

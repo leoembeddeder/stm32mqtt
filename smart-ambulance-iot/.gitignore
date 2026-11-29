@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.db
+
+# React
+node_modules/
+dist/
+build/
+
+# STM32
+*.o
+*.d
+Debug/
+*.elf
+*.map
+*.list
+
+# System
+.DS_Store
+Thumbs.db
+*.log

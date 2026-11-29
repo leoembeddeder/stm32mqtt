@@ -1,0 +1,11 @@
+---- SendCommand Matches (10 in 1 files) ----
+ESP8266.c (Core\Src) line 5 : static ESP_Status SendCommand(const char *cmd, const char *ack, uint32_t timeout);
+ESP8266_INIT in ESP8266.c (Core\Src) :     if (SendCommand("AT\r\n", "OK", 2000) != ESP_OK)
+ESP8266_INIT in ESP8266.c (Core\Src) :     SendCommand("ATE0\r\n", "OK", 2000); // Disable Echo
+ESP8266_CONNECTWIFI in ESP8266.c (Core\Src) :     if (SendCommand(cmd, "OK", 2000) != ESP_OK)
+ESP8266_CONNECTWIFI in ESP8266.c (Core\Src) :     if (SendCommand(cmd, "WIFI CONNECTED", 10000) != ESP_OK)
+ESP8266_SENDDATATOCLOUD in ESP8266.c (Core\Src) :     if (SendCommand(cmd, "CONNECT", 5000) != ESP_OK)
+ESP8266_SENDDATATOCLOUD in ESP8266.c (Core\Src) :     if (SendCommand(cmd, ">", 2000) != ESP_OK)
+ESP8266_SENDDATATOCLOUD in ESP8266.c (Core\Src) :     if (SendCommand(httpReq, "SEND OK", 5000) != ESP_OK)
+ESP8266.c (Core\Src) line 69 : static ESP_Status SendCommand(const char *cmd, const char *ack, uint32_t timeout)
+SendCommand in ESP8266.c (Core\Src) :                 return SendCommand(cmd, ack, timeout); // Retry

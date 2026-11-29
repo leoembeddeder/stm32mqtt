@@ -1,0 +1,4 @@
+---- Look_for Matches (3 in 2 files) ----
+UartRingbuffer_multi.c (Core\Src) line 73 : int Look_for (char *str, char *buffertolookinto)
+UartRingbuffer_multi.h (Core\Inc) line 48 :  * @USAGE:: if (Look_for ("some string", buffer)) do something
+UartRingbuffer_multi.h (Core\Inc) line 50 : int Look_for (char *str, char *buffertolookinto);

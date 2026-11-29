@@ -1,0 +1,6 @@
+# Build output: the .elf/.map are build products; keep them out of git
+Debug/
+Release/
+
+# Fleet settings: first-boot password, SIM PIN (template: fleet_config.h.example)
+Core/Inc/fleet_config.h
